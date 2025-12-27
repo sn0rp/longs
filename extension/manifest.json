@@ -1,0 +1,21 @@
+{
+    "manifest_version": 3,
+    "name": "YouTube Shorts → Standard Player",
+    "description": "Automatically redirects YouTube Shorts URLs to the standard watch page.",
+    "version": "1.0.1",
+    "host_permissions": [
+      "*://www.youtube.com/*",
+      "*://m.youtube.com/*"
+    ],
+    "content_scripts": [
+      {
+        "matches": [
+          "*://www.youtube.com/*",
+          "*://m.youtube.com/*"
+        ],
+        "js": ["content.js"],
+        "run_at": "document_start"
+      }
+    ]
+  }
+  
