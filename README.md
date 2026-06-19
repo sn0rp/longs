@@ -1,6 +1,8 @@
 # YouTube Shorts → Standard Player
 Automatically redirects YouTube Shorts links to the normal YouTube video page.
 
+> This extension is not maintained. If YouTube updates with a breaking change, edit `content.js` to fix - it's less than 40 lines of code!
+
 Instead of this:
 
 https://www.youtube.com/shorts/dQw4w9WgXcQ
